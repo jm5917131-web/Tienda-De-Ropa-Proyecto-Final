@@ -19,6 +19,10 @@ CSS Grid
 
 Media Queries
 
+JavaScript
+
+Carrito
+
 Objetivo:
 
 El objetivo del proyecto es aplicar los conocimientos aprendidos sobre desarrollo web, creando una página estructurada, responsiva y fácil de navegar.
