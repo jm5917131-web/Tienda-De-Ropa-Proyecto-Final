@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhokemvi - Tienda de Ropa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <h1>Jhokemvi</h1>
+        <p>Tu tienda de ropa</p>
+    </header>
+
+    <!-- Navegación -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#carrito">Carrito</a></li>
+            <li><a href="#resenas">Reseñas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Inicio -->
+        <section id="inicio">
+            <h2>Bienvenidos a Jhokemvi</h2>
+
+            <p>
+                Somos una tienda de ropa que ofrece prendas modernas,
+                cómodas y de buena calidad.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b"
+                 alt="Ropa de moda">
+        </section>
+
+    <!-- Productos -->
+<section id="productos">
+    <h2>Nuestros Productos</h2>
+
+    <div class="productos-container" id="productos-container">
+        <!-- Los productos serán cargados mediante JavaScript -->
+    </div>
+</section>
+
+        <!-- Carrito -->
+    <section id="carrito">
+    <h2>Carrito de compras</h2>
+
+    <div id="carrito-container">
+        <!-- Los productos del carrito aparecerán aquí -->
+    </div>
+
+    <p>
+        Total: $<span id="total-carrito">0</span>
+    </p>
+
+    <button id="finalizar-compra">Finalizar compra</button>
+    </section>
+
+        <!-- Reseñas -->
+        <section id="reseñas">
+            <h2>Reseñas de nuestros clientes</h2>
+
+            <div class="reseñas-container">
+
+                <article class="reseña">
+                    <h3>⭐⭐⭐⭐⭐</h3>
+                    <p>
+                        "Muy buena calidad y excelente atención."
+                    </p>
+                    <p>- Cliente 1</p>
+                </article>
+
+                <article class="reseña">
+                    <h3>⭐⭐⭐⭐⭐</h3>
+                    <p>
+                        "La ropa es muy linda y llegó rápido."
+                    </p>
+                    <p>- Cliente 2</p>
+                </article>
+
+                <article class="reseña">
+                    <h3>⭐⭐⭐⭐</h3>
+                    <p>
+                        "Muy buenos productos y precios."
+                    </p>
+                    <p>- Cliente 3</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <form action="https://formspree.io/f/xrpegvwv" method="POST">
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Jhokemvi - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
